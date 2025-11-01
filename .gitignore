@@ -42,13 +42,16 @@ instance/
 .env
 .env.local
 
-# Model files (optional - uncomment if you don't want to commit model files)
-# *.keras
-# *.h5
-# *.joblib
+# Model files (too large for GitHub)
+*.keras
+*.h5
+*.joblib
+*.pkl
+*.pth
 
-# Data files (optional - uncomment if you don't want to commit data files)
-# *.csv
+# Data files (too large for GitHub)
+*.csv
+!requirements.txt  # Keep requirements.txt
 
 # Jupyter Notebook
 .ipynb_checkpoints
