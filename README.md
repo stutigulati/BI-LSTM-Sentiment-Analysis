@@ -79,11 +79,14 @@ A beautiful, modern web application for sentiment analysis using a deep learning
 ├── static/
 │   ├── confusion_matrix.png
 │   └── training_curves.png
-├── sentiment_model.keras  # Trained model
-├── tokenizer.joblib       # Text tokenizer
+├── sentiment_model.keras  # Trained model (not in repo, see MODEL_FILES.md)
+├── tokenizer.joblib       # Text tokenizer (not in repo, see MODEL_FILES.md)
 ├── requirements.txt       # Python dependencies
+├── MODEL_FILES.md        # Instructions for model files
 └── README.md             # This file
 ```
+
+**Note:** The model files (`sentiment_model.keras`, `tokenizer.joblib`) are not included in this repository due to GitHub's file size limits. See `MODEL_FILES.md` for setup instructions.
 
 ## 🔧 Troubleshooting
 
